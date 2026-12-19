@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/admin.css"><title>Administration — KOUSSY PHONE</title></head>
+<body hidden>
+<header class="tp"><div class="wrap tpi">
+  <a class="tbb" href="/admin"><b>KOUSSY PHONE</b><span>Administration</span></a>
+  <nav class="tabs" aria-label="Sections"><button data-v="overview">Aperçu</button><button data-v="products">Produits</button><button data-v="categories">Catégories</button></nav>
+  <div class="tr"><a class="btn out sm" href="/" target="_blank" rel="noopener">Voir le site</a><button class="btn out sm" id="lo" type="button">Déconnexion</button></div>
+</div></header>
+<main class="wrap" id="v"></main>
+
+<dialog id="pd"><form id="pf" class="fm" novalidate>
+  <h2 id="pt"></h2>
+  <div class="g2">
+    <label>Nom du produit *<input id="fn" maxlength="120"></label>
+    <label>Catégorie *<select id="fcat"></select></label>
+    <label>Marque *<input id="fb" maxlength="60"></label>
+    <label>Modèle *<input id="fm" maxlength="80"></label>
+    <label>Prix (DA) *<input id="fp" type="number" min="0" step="1" inputmode="numeric"></label>
+    <label>Quantité en stock *<input id="fs" type="number" min="0" step="1" inputmode="numeric"></label>
+  </div>
+  <label>Description courte<input id="fsd" maxlength="200"></label>
+  <label>Description complète<textarea id="fd"></textarea></label>
+  <div class="g2"><label class="ck"><input type="checkbox" id="fav">Disponible à la vente</label><label class="ck"><input type="checkbox" id="fact">Visible sur le site</label></div>
+  <div><b>Images</b><div class="ig" id="ig"></div><label class="btn out sm" style="margin-top:10px">Ajouter des images<input id="fi" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden></label></div>
+  <div><b>Caractéristiques techniques</b> <small>(facultatif)</small><div id="sr"></div><button type="button" class="btn out sm" id="ar">Ajouter une caractéristique</button></div>
+  <p class="err" id="pe" role="alert"></p>
+  <div class="acts"><button type="button" class="btn out" id="cn2">Annuler</button><button class="btn" id="sv">Enregistrer</button></div>
+</form></dialog>
+<dialog id="cd"><form method="dialog" class="fm"><p id="ct"></p><div class="acts"><button class="btn out" value="no">Annuler</button><button class="btn" value="yes">Supprimer</button></div></form></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="/js/config.js"></script><script src="/js/admin.js"></script>
+</body></html>
